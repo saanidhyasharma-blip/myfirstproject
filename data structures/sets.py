@@ -1,0 +1,9 @@
+'''
+sets={1,2,332,45,65,74}
+sets.add(12)
+print(sets)
+'''
+set2={1,2,332,45,65,74}
+set1={1,222,32,45,654,714} 
+print(set1.union(set2))
+print(set1.intersection(set2))

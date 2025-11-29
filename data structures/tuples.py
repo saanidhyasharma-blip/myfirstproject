@@ -1,0 +1,9 @@
+'''
+tuples=(19,12,33)
+a,b,c=tuples
+print(tuples[0])
+print(a)
+'''
+tuple=(22,33,44,11,22,44,66,33)
+print(tuple.index(22))
+print(tuple.count(22))
